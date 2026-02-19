@@ -8,7 +8,7 @@ st.markdown("""
     <style>
     /* Arrière-plan général marron */
     .stApp {
-        background-color: #5D4037;
+        background-color: #FEEBF4;
         color: white;
     }
     
